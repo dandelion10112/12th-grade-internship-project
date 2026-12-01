@@ -1,0 +1,22 @@
+.app img, .app p {
+    margin:auto;
+}
+.app p {
+    text-align:center;
+    margin:auto
+}
+.app {
+    width:60px;
+    margin:20px;
+}
+#apps {
+    width: 300px;
+    /* background-color:blue; */
+
+}
+#app1, #app2, #app3 {
+    float:right;
+}
+#app4, #app5 {
+    float:right;
+}
