@@ -1,22 +1,72 @@
+body {
+    background-color: #1a1a1a;
+}
 .app img, .app p {
     margin:auto;
 }
 .app p {
     text-align:center;
-    margin:auto
+    margin:auto;
+    color:white;
 }
 .app {
     width:60px;
-    margin:20px;
+    margin:20px;    
 }
 #apps {
     width: 300px;
-    /* background-color:blue; */
+}
+#start, .bottomApp {
+    display:inline-block;
+}
+#start {
+    float:left;
+}
+#bottomBar {
+    bottom:0;
+    left:0;
+    position:fixed;
+    width:100%;
+    background-color:#505050;
+    display:flex;
+    align-items:stretch;
+}
+#bottomAppWrap {
+    padding:0px 50px;
+    display:inline-flex;
+    background-color:#1f1e1e;
+}
+.bottomApp {
+    padding:0px 5px;
+}
+#bottomAppWrap {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    
+}
+#bottomAppWrap, #start {
+    display:inline-block;
+}
+#barEl {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+#appBottom {
+    display:inline-block;
+}
 
+#bottomBar {
+display:flex;
+    align-items:stretch;
 }
-#app1, #app2, #app3 {
-    float:right;
-}
-#app4, #app5 {
-    float:right;
+#barEl {
+        display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    margin:auto;
 }
