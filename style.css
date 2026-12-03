@@ -1,6 +1,6 @@
 body {
     background-color: #1a1a1a;
-    overflow: hidden;
+    /* overflow: hidden; */
 }
 .app img, .app p {
     margin:auto;
