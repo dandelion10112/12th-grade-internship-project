@@ -1,3 +1,13 @@
+let clickSoundEffect = new Audio('/audio/popSound.mp3');
+let apps = document.querySelectorAll(".app");
+apps.forEach((app) => {
+    app.addEventListener("click", function() {
+        clickSoundEffect.currentTime = 0;
+        clickSoundEffect.play();
+    });
+});
+
+
 let windows = document.querySelectorAll(".window");
 windows.forEach((window) => {
     
