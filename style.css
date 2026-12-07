@@ -104,3 +104,25 @@ display:flex;
     position:absolute;
     z-index:0;
 }
+.hidden {
+    display:;
+}
+#startDropList {
+    list-style-type: none;
+}
+#startDropUpCont {
+    
+}
+#startDropUp {
+    color:white;
+    position: relative;
+    top:50px;
+    padding-left:0px;
+    margin-right:0px;
+    z-index:1;
+    background-color:gray;
+    width:150px;
+}
+.window {
+    display:none;
+}
