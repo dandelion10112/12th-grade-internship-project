@@ -105,23 +105,23 @@ display:flex;
     z-index:0;
 }
 .hidden {
-    display:;
+    display:none;
 }
 #startDropList {
     list-style-type: none;
 }
-#startDropUpCont {
-    
-}
+
 #startDropUp {
     color:white;
     position: relative;
-    top:50px;
+    bottom:20px;
     padding-left:0px;
     margin-right:0px;
     z-index:1;
     background-color:gray;
     width:150px;
+    position:fixed;
+    display:none;
 }
 .window {
     display:none;

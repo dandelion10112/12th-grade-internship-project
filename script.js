@@ -1,5 +1,14 @@
 let clickSoundEffect = new Audio('/audio/popSound.mp3');
 let apps = document.querySelectorAll(".app");
+let startBtn = document.getElementById("startBtn");
+let startDropUp = document.getElementById("startDropUp");
+startBtn.addEventListener("click",function() {
+    if (startDropUp.classList.contains("hidden")) {
+        startDropUp.classList.remove("hidden");
+    } else {
+        startDropUp.classList.add("hidden");
+    }
+});
 apps.forEach((app) => {
     app.addEventListener("click", function() {
         clickSoundEffect.currentTime = 0;
