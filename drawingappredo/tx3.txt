@@ -1,0 +1,45 @@
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+
+// Offscreen buffer prevents a single stroke from darkening on itself
+const strokeCanvas = document.createElement("canvas");
+strokeCanvas.width = canvas.width;
+strokeCanvas.height = canvas.height;
+const strokeCtx = strokeCanvas.getContext("2d");
+
+let drawing = false;
+
+function configureHighlighter(targetCtx) {
+  targetCtx.strokeStyle = "rgba(255, 235, 59, 0.35)";
+  targetCtx.lineWidth = 24;
+  targetCtx.lineCap = "square";
+  targetCtx.lineJoin = "round";
+}
+
+function getPos(e) {
+  const rect = canvas.getBoundingClientRect();
+  return { x: e.clientX - rect.left, y: e.clientY - rect.top };
+}
+
+canvas.addEventListener("pointerdown", (e) => {
+  drawing = true;
+  const { x, y } = getPos(e);
+  strokeCtx.clearRect(0, 0, strokeCanvas.width, strokeCanvas.height);
+  configureHighlighter(strokeCtx);
+  strokeCtx.beginPath();
+  strokeCtx.moveTo(x, y);
+});
+
+canvas.addEventListener("pointermove", (e) => {
+  if (!drawing) return;
+  const { x, y } = getPos(e);
+  strokeCtx.lineTo(x, y);
+  strokeCtx.stroke();
+});
+
+window.addEventListener("pointerup", () => {
+  if (!drawing) return;
+  drawing = false;
+  ctx.drawImage(strokeCanvas, 0, 0);
+  strokeCtx.clearRect(0, 0, strokeCanvas.width, strokeCanvas.height);
+});

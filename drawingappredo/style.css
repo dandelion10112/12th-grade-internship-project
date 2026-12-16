@@ -1,0 +1,107 @@
+body {
+    background-color:darkgray;
+}
+
+#black {background-color:black;}
+#gray {background-color:gray;}
+#white {background-color:white;}
+#red {background-color:red;}
+#orange {background-color:orange;}
+#yellow {background-color:yellow;}
+#green {background-color:green;}
+#blue {background-color:blue;}
+#purple {background-color:purple;}
+#pink {background-color:pink;}
+
+.color {
+    width:25px;
+    height:25px;
+    border:2px solid black;
+    display:inline-block;
+}
+#brushSize, #brSizeP {
+    display:inline-block;
+}
+#textBrushSize {
+    width:40px;
+    height:18px;
+   resize:none;
+}
+#brSizeP {
+    width:30px;
+    text-align:center;
+}
+#brushSizeWrap button, #brushSizeWrap #textBrushSize, #brushSizeWrap p {
+    vertical-align:baseline;
+}
+#brushSize {
+    vertical-align:sub;
+}
+#colorField div {
+    vertical-align:baseline;
+}
+#colorPicker {
+    vertical-align:7px;
+}
+
+.activeColor {
+    border-color:#6d8572;
+}
+#tools {
+    display:inline-block;
+    vertical-align:top;
+}
+#tools div {
+    background-color:white;
+    padding:5px 8px;
+    margin:5px;
+}
+#tools div button {
+    margin:0px;
+}
+#resizeWidthP, #resizeWidth {
+    display:inline-block;
+}
+#resizeHeightP, #resizeHeight {
+    display:inline-block;
+}
+#resizeWindow {
+    background-color:white;
+    border:2px black solid;
+    padding:20px;
+    display:none;
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    text-align:center;
+}
+#saveCanvas, #canvasEdits {
+    display:inline-block;
+}
+#canvasDiv {
+    position: relative;
+  display: inline-block;
+}
+#background {
+    display:block;
+}
+#canvas {
+    position:absolute;
+    top:0;
+    left:0;
+}
+#bgTransparentBtn {
+    width:25px;
+    height:25px;
+    display: inline-flex;
+    vertical-align: top;
+ background-image:
+      linear-gradient(45deg, #ccc 25%, transparent 25%), 
+      linear-gradient(135deg, #ccc 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, #ccc 75%),
+      linear-gradient(135deg, transparent 75%, #ccc 75%);
+    background-size:5px 5px; 
+    background-position:0 0, 12.5px 0, 12.5px -12.5px, 0px 12.5px; 
+
+}

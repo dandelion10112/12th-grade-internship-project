@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel = "stylesheet" href = "style.css">
+    </head>
+    <body>
+        <div id = "drawingWrap">
+            <div>
+                <div id = "saveCanvas">
+                    <button id = "saveBtn">SAVE</button>
+                </div>
+                <div id = "canvasEdits">
+                    <button id = "resizeCanvasBtn">RESIZE CANVAS</button>
+                    <button id = "clearCanvasBtn">CLEAR</button>
+                    <input type = "color" id = "canvasColorPicker" value = "#FFFFFF">
+                       <div id = "bgTransparentBtn"></div>
+                   
+                </div>
+            </div>
+            
+                <div id = "canvasDiv">
+                <canvas id = "background"></canvas>
+                <canvas id = "canvas"></canvas>
+            
+            </div>
+            
+            
+            <div id = "tools">
+                
+                <img id = "eraser" src = "brushEraser.png">
+            </div>
+            <div id = "colorField">
+                <div id = "black" class = "color activeColor"></div>
+                <div id = "gray" class = "color"></div>
+                <div id = "white" class = "color"></div>
+                <div id = "red" class = "color"></div>
+                <div id = "orange" class = "color"></div>
+                <div id = "yellow" class = "color"></div>
+                <div id = "green" class = "color"></div>
+                <div id = "blue" class = "color"></div>
+                <div id = "purple" class = "color"></div>
+                <div id = "pink" class = "color"></div>
+                <input type = "color" id = "colorPicker">
+            </div>
+            <div id = "brushSizeWrap">
+                <input type = "number" id = "textBrushSize" min = "1" max = "1000">
+                <input type = "range" min="1" max = "1000" id = "brushSize" onchange = "setSizeP()" value = "2">
+                <button id = "sizeMinus">-</button>
+                <p id = "brSizeP">2</p>
+                <button id = "sizePlus">+</button>  
+            </div>
+            <div id = "resizeWindow">
+                <h2>Resize Canvas</h4>
+                <p>maximum size is 800x500</p>
+                <p id = "resizeWidthP">width:</p>
+                <input id = "resizeWidth" type = "number" min = "200" max = "800">
+                <br>
+                <p id = "resizeHeightP">height:</p>
+                <input id = "resizeHeight" type = "number" min = "200" max = "500">
+                <br>
+                <p style = "color:red;"><strong>Resizing the canvas will erase your drawing. are you sure you want to continue?</strong></p>
+                <button id = "confirmResize">RESIZE</button>
+                <button id = "cancelResize">CANCEL</button>
+            </div>
+            <p id = "mousePos"></p>
+        </div>
+        <script src = "script.js"></script>
+    </body>
+</html>
