@@ -126,3 +126,11 @@ display:flex;
 .window {
     display:none;
 }
+.paintIframe {
+    width:500px;
+    height:500px;
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+}

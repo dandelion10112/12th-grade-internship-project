@@ -2,11 +2,34 @@ let clickSoundEffect = new Audio('/audio/popSound.mp3');
 let apps = document.querySelectorAll(".app");
 let startBtn = document.getElementById("startBtn");
 let startDropUp = document.getElementById("startDropUp");
+let paintProgramBtn = document.getElementById("paintProgram");
+
+paintProgramBtn.addEventListener("click", function() {
+    startDropUp.style.display = "none";
+    let paintWindow = document.createElement("div");
+    //paintWindow.classList.add("window");
+    paintWindow.classList.add("paintWindow");
+    let paintClose = document.createElement("button");
+    paintClose.textContent = "X";
+    paintClose.classList.add("close");
+    let paintIframe = document.createElement("iframe");
+    paintIframe.src = "/drawingappredo/index.html";
+    paintIframe.classList.add("paintIframe");
+    document.body.appendChild(paintWindow);
+    paintWindow.appendChild(paintClose);
+    paintWindow.appendChild(paintIframe);
+    paintClose.addEventListener("click", function() {
+        paintWindow.remove();
+    });
+});
+
 startBtn.addEventListener("click",function() {
-    if (startDropUp.classList.contains("hidden")) {
-        startDropUp.classList.remove("hidden");
+    if (startDropUp.style.display === "none") {
+        //startDropUp.classList.remove("hidden");
+        startDropUp.style.display = "block";
     } else {
-        startDropUp.classList.add("hidden");
+        //startDropUp.classList.add("hidden");
+        startDropUp.style.display = "none";
     }
 });
 apps.forEach((app) => {
