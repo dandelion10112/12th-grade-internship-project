@@ -1,4 +1,4 @@
-let clickSoundEffect = new Audio('/audio/popSound.mp3');
+let clickSoundEffect = new Audio('./audio/popSound.mp3');
 let apps = document.querySelectorAll(".app");
 let startBtn = document.getElementById("startBtn");
 let startDropUp = document.getElementById("startDropUp");
