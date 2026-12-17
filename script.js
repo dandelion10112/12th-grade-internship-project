@@ -13,7 +13,7 @@ paintProgramBtn.addEventListener("click", function() {
     paintClose.textContent = "X";
     paintClose.classList.add("close");
     let paintIframe = document.createElement("iframe");
-    paintIframe.src = "/drawingappredo/index.html";
+    paintIframe.src = "./drawingappredo/index.html";
     paintIframe.classList.add("paintIframe");
     document.body.appendChild(paintWindow);
     paintWindow.appendChild(paintClose);
