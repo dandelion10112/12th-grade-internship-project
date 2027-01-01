@@ -1,4 +1,4 @@
-let clickSoundEffect = new Audio('/audio/popSound.mp3');
+let clickSoundEffect = new Audio('./audio/popSound.mp3');
 let apps = document.querySelectorAll(".app");
 let startBtn = document.getElementById("startBtn");
 let startDropUp = document.getElementById("startDropUp");
@@ -13,7 +13,7 @@ paintProgramBtn.addEventListener("click", function() {
     paintClose.textContent = "X";
     paintClose.classList.add("close");
     let paintIframe = document.createElement("iframe");
-    paintIframe.src = "/drawingappredo/index.html";
+    paintIframe.src = "./drawingappredo/index.html";
     paintIframe.classList.add("paintIframe");
     document.body.appendChild(paintWindow);
     paintWindow.appendChild(paintClose);
