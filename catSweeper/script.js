@@ -1,4 +1,4 @@
-function initiateGame({width, height, mineCount}) {
+function initiateGame({width, height, minesCount}) {
     const state = {
         minesCount,
         minesLeft: minesCount,
